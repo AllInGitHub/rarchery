@@ -1,6 +1,6 @@
-# rarchery
+# Rarchery
 
-Enter a description of your game here. And maybe more documentation too, if you like.
+Rarchery is a literal interpretation of "one-hit wonder" as a NES archery game made for the STFJam December 2026
 
 ## How to compile
 
